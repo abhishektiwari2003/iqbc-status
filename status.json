@@ -1,13 +1,13 @@
 {
-  "mode": "ok",
-  "title": "",
-  "message": "",
-  "updatedAt": "2026-11-10T11:01:28.930Z",
+  "mode": "maintenance",
+  "title": "We'll be right back",
+  "message": "We're experiencing a temporary service disruption and are working to restore it. Please try again shortly.",
+  "updatedAt": "2026-12-24T17:37:52.357Z",
   "source": "auto",
   "manualHold": false,
   "monitor": {
-    "failStreak": 1,
+    "failStreak": 2,
     "okStreak": 0,
-    "lastCheckAt": "2026-12-24T10:57:57.416Z"
+    "lastCheckAt": "2026-12-24T17:37:52.357Z"
   }
 }
