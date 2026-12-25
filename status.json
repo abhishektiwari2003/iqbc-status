@@ -6,8 +6,8 @@
   "source": "auto",
   "manualHold": false,
   "monitor": {
-    "failStreak": 3,
+    "failStreak": 4,
     "okStreak": 0,
-    "lastCheckAt": "2026-12-24T22:11:41.293Z"
+    "lastCheckAt": "2026-12-25T02:36:16.945Z"
   }
 }
